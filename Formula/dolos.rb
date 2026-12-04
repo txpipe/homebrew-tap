@@ -1,19 +1,19 @@
 class Dolos < Formula
   desc "A Cardano data-node built in Rust"
   homepage "https://github.com/txpipe/dolos"
-  version "1.6.4"
+  version "1.6.5"
   if OS.mac? && Hardware::CPU.arm?
-    url "https://github.com/txpipe/dolos/releases/download/v1.6.4/dolos-aarch64-apple-darwin.tar.gz"
-    sha256 "ff6331e3265939b959e6ca9dca10e1e74fd516994e568a61246847e31afbd30a"
+    url "https://github.com/txpipe/dolos/releases/download/v1.6.5/dolos-aarch64-apple-darwin.tar.gz"
+    sha256 "9ec1bd6a57744ed83e66675c85526de57ec492d9affd087f363fe25087723a6b"
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/txpipe/dolos/releases/download/v1.6.4/dolos-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "bb83f382e68505a63f8703e71b008911f27d96b90a52b658ae71bfe1d2684b25"
+      url "https://github.com/txpipe/dolos/releases/download/v1.6.5/dolos-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "2182c4f67639ba86b9ac9e3fe8167f470daaacb955c2bfa4f472f8031a3d67c0"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/txpipe/dolos/releases/download/v1.6.4/dolos-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "412c1bf5ee45021bd1b2eae0d682b074040b9b8d0b821bbeeebc437758a3967f"
+      url "https://github.com/txpipe/dolos/releases/download/v1.6.5/dolos-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "be54b9fe174436db8c7c27a4bcbb815f7c53d12fe4f1e74b2492d6259b36970f"
     end
   end
   license "Apache-2.0"

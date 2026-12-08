@@ -1,19 +1,19 @@
 class Oura < Formula
   desc "The tail of Cardano"
   homepage "https://github.com/txpipe/oura"
-  version "2.3.0"
+  version "2.3.1"
   if OS.mac? && Hardware::CPU.arm?
-    url "https://github.com/txpipe/oura/releases/download/v2.3.0/oura-aarch64-apple-darwin.tar.xz"
-    sha256 "717b9af270f6ccfe0daed482cb110445e80dd4314aef093fd24d0eb6b4720bb5"
+    url "https://github.com/txpipe/oura/releases/download/v2.3.1/oura-aarch64-apple-darwin.tar.xz"
+    sha256 "a8eaa581a186fa1c7142c3d2a5c75a8b845d8b6e4150cef62003e7483d1e480e"
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/txpipe/oura/releases/download/v2.3.0/oura-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "8f9cc05777f6d0328a1e204ac8674dfb4c16916b92be515fc85d65a09a8bfa0e"
+      url "https://github.com/txpipe/oura/releases/download/v2.3.1/oura-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "bc93c7f8ad64f630ff9501c0ae4eecf8ac5a99c58e25a64c503d7203693bb0c1"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/txpipe/oura/releases/download/v2.3.0/oura-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "926f2bc383b3ec2bff17d97aa82b6739d2ebc5d893025cf6a192604d3191537e"
+      url "https://github.com/txpipe/oura/releases/download/v2.3.1/oura-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "285fca3e661d493662cd4964b90d299d1299fd925a7f0ccde351d1a584855421"
     end
   end
   license "Apache-2.0"
